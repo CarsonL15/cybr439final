@@ -1,0 +1,11 @@
+label,accuracy,precision,recall,f1,inference_ms_per_url,train_seconds,config
+hidden=32,0.9994,0.9999,0.9986,0.9993,0.00009,2.02,"{'hidden_sizes': [32], 'activation': 'relu', 'lr': 0.1, 'epochs': 20, 'batch_size': 256}"
+hidden=64,0.9993,0.9999,0.9986,0.9992,0.00023,2.36,"{'hidden_sizes': [64], 'activation': 'relu', 'lr': 0.1, 'epochs': 20, 'batch_size': 256}"
+hidden=128,0.9993,0.9999,0.9984,0.9992,0.00038,3.75,"{'hidden_sizes': [128], 'activation': 'relu', 'lr': 0.1, 'epochs': 20, 'batch_size': 256}"
+hidden=64x32,0.9997,1.0000,0.9993,0.9996,0.00025,3.42,"{'hidden_sizes': [64, 32], 'activation': 'relu', 'lr': 0.1, 'epochs': 20, 'batch_size': 256}"
+lr=0.001,0.9792,0.9772,0.9740,0.9756,0.00027,2.53,"{'hidden_sizes': [64], 'activation': 'relu', 'lr': 0.001, 'epochs': 20, 'batch_size': 256}"
+lr=0.01,0.9937,0.9936,0.9916,0.9926,0.00032,2.51,"{'hidden_sizes': [64], 'activation': 'relu', 'lr': 0.01, 'epochs': 20, 'batch_size': 256}"
+lr=0.1,0.9993,0.9999,0.9986,0.9992,0.00025,2.41,"{'hidden_sizes': [64], 'activation': 'relu', 'lr': 0.1, 'epochs': 20, 'batch_size': 256}"
+act=sigmoid,0.9980,0.9989,0.9963,0.9976,0.00064,3.20,"{'hidden_sizes': [64], 'activation': 'sigmoid', 'lr': 0.1, 'epochs': 20, 'batch_size': 256}"
+act=relu,0.9993,0.9999,0.9986,0.9992,0.00019,2.50,"{'hidden_sizes': [64], 'activation': 'relu', 'lr': 0.1, 'epochs': 20, 'batch_size': 256}"
+act=tanh,0.9993,0.9999,0.9986,0.9992,0.00039,3.28,"{'hidden_sizes': [64], 'activation': 'tanh', 'lr': 0.1, 'epochs': 20, 'batch_size': 256}"

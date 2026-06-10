@@ -1,0 +1,11 @@
+# Dataset is a 56 MB public UCI file, not committed. See README for download.
+PhiUSIIL_Phishing_URL_Dataset.csv
+
+# macOS junk
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
